@@ -4,7 +4,8 @@
   "description": "Frontend practice with header",
   "main": "src/main.js",
   "scripts": {
-    
+    "lint": "mate-scripts lint",
+    "test:only": "mate-scripts test",
     "test": "npm run lint && npm run test:only"
   },
   "keywords": [],
