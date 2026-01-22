@@ -4,14 +4,7 @@
   "description": "Frontend practice with header",
   "main": "src/main.js",
   "scripts": {
-    "init": "mate-academy-scripts init",
-    "start": "mate-academy-scripts start",
-    "lint": "mate-academy-scripts lint",
-    "test:only": "mate-academy-scripts test",
-    "build": "mate-academy-scripts build",
-    "deploy": "mate-academy-scripts deploy",
-    "update": "mate-academy-scripts update",
-    "postinstall": "npm run update",
+    
     "test": "npm run lint && npm run test:only"
   },
   "keywords": [],
