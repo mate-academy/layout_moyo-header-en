@@ -12,7 +12,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
   padding:0 40px;
   background-color: #fff;
 }
@@ -36,20 +37,17 @@ body {
 
 .nav-link {
   position: relative;
-
+  text-transform: uppercase;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
+  position: relative;
   height: 56px;
-
   text-decoration: none;
   color: #000;
-
   font-size: 12px;
   font-weight: 500;
   text-transform: uppercase;
-
   transition: color 0.3s;
 }
 
@@ -58,29 +56,31 @@ body {
 }
 
 .nav-link.is-active {
+  position: relative;
   color: var(--moyo-blue);
 }
 
 .nav-link::after {
   content: '';
-
   position: absolute;
-  left: 0;
-  right: 0;
   bottom: 0;
-
+  width: 100%;
+  left: 50%;
   height: 4px;
   background-color: var(--moyo-blue);
   border-radius: 8px;
-
   opacity: 0;
-  transition: opacity 0.3s;
+  transform-origin: center;
+  transition: opacity 0.2s, transform 0.2s;
+  transform: translateX(-50%) scaleX(0);
 }
 
 .nav-link:hover::after {
+  transform: translateX(-50%) scaleX(1);
   opacity: 1;
 }
 
 .nav-link.is-active::after {
+  transform: translateX(-50%) scaleX(1);
   opacity: 1;
 }
