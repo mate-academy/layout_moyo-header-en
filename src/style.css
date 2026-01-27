@@ -3,8 +3,7 @@
   --nav-height: 56px;
 }
 body {
-  margin: 0;
-  font-family: 'Roboto', sans-serif;
+  font-family: 'Roboto', Arial, sans-serif;
   background-color: rgb(201, 204, 204);
 }
 .header {
@@ -19,17 +18,18 @@ body {
   display: block;
   width: 40px;
   height: 40px;
+  src: url(images/logo.png);
 }
-.nav-list {
+.nav_list {
   display: flex;
   list-style: none;
 }
 
-.nav-item + .nav-item {
+.nav_item + .nav_item {
   margin-left: 24px;
 }
 
-.nav-link {
+.nav_link {
   text-transform: uppercase;
   display: inline-flex;
   align-items: center;
@@ -44,14 +44,14 @@ body {
   transition: color 0.3s;
 }
 
-.nav-link:hover {
+.nav_link:hover {
   color: var(--blue);
 }
-.nav-link.is-active {
+.nav_link.is-active {
   position: relative;
   color: var(--blue);
 }
-.nav-link::after {
+.nav_link::after {
   content: '';
   position: absolute;
   width: 100%;
@@ -65,18 +65,19 @@ body {
   transition: opacity 0.2s ease, transform 0.2s ease;
   transform: translateX(-50%) scaleX(0);
 }
-.nav-link:focus-visible{
+.nav_link:focus-visible{
   color: var(--blue);
 }
-.nav-link:focus-visible::after{
+.nav_link:focus-visible::after{
   transform: translateX(-50%) scaleX(1);
   opacity: 1;
 }
-.nav-link:hover::after {
+.nav_link:hover::after {
   transform: translateX(-50%) scaleX(1);
+  color: var(--blue);
   opacity: 1;
 }
-.nav-link.is-active::after {
+.nav_link.is-active::after {
   transform: translateX(-50%) scaleX(1);
   opacity: 1;
 }
